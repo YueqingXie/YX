@@ -31,8 +31,8 @@ class dog extends Component {
                         <div className="YXdetail">
                             <p className="YXdetailP">Name: Shiyi</p>
                             <p className="YXdetailP">Gender: Male</p>
-                            <p className="YXdetailP">Born: November 22, 2021(age 3 years), Canada</p>
-                            <p className="YXdetailP">Weight: 55kg</p>
+                            <p className="YXdetailP">Born: November 22, 2021(age 5 years), Canada</p>
+                            <p className="YXdetailP">Weight: 50kg</p>
                         </div>
                     </div>
                 </div>

@@ -154,7 +154,7 @@ class YX extends Component {
                     <div className="col s12 m3 l3">
                         <div className="card">
                         <div className="card-image">
-                            <img src="../YX/7.JPG" alt="" className="responsive-img materialboxed"/>
+                            <img src="../YX/17.jpg" alt="" className="responsive-img materialboxed"/>
                         </div>
                         </div>
                     </div>
@@ -170,7 +170,7 @@ class YX extends Component {
                     <div className="col s12 m3 l3">
                         <div className="card">
                         <div className="card-image">
-                            <img src="../YX/5.JPG" alt="" className="responsive-img materialboxed"/>
+                            <img src="../YX/18.jpg" alt="" className="responsive-img materialboxed"/>
                         </div>
                         </div>
                     </div>

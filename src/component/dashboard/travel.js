@@ -13,43 +13,49 @@ class travel extends Component {
             <div className="scrollspy" id="top">
             <div className="row">
             <div className="col s12 m12 l12 center">
-            <ul className="tabs">
-                    <li className="tab">
-                    <a href="#picsChina" className=" indigo-text text-darken-4">China</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsCanada" className="indigo-text text-darken-4">Canada</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsUSA" className="indigo-text text-darken-4">USA</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsMaldives" className="active indigo-text text-darken-4">Maldives</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsEurope" className="indigo-text text-darken-4">Europe</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsMexico" className="indigo-text text-darken-4">Mexico</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsBahamas" className="indigo-text text-darken-4">Bahamas</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsHonduras" className="indigo-text text-darken-4">Honduras</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsThailand" className="indigo-text text-darken-4">Thailand</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsMalaysia" className="indigo-text text-darken-4">Malaysia</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsKorea" className="indigo-text text-darken-4">Korea</a>
-                    </li>
-                    <li className="tab">
-                    <a href="#picsJapan" className="indigo-text text-darken-4">Japan</a>
-                    </li>
+            <ul className="tabs travel-tabs">
+                <li className="tab">
+                <a href="#picsChina" className="indigo-text text-darken-4">China</a>
+                </li>
+                <li className="tab">
+                <a href="#picsCanada" className="indigo-text text-darken-4">Canada</a>
+                </li>
+                <li className="tab">
+                <a href="#picsUSA" className="indigo-text text-darken-4">USA</a>
+                </li>
+                <li className="tab">
+                <a href="#picsMaldives" className="indigo-text text-darken-4">Maldives</a>
+                </li>
+                <li className="tab">
+                <a href="#picsAustralia" className="active indigo-text text-darken-4">Australia</a>
+                </li>
+                <li className="tab">
+                <a href="#picsNewZealand" className="indigo-text text-darken-4">New Zealand</a>
+                </li>
+                <li className="tab">
+                <a href="#picsEurope" className="indigo-text text-darken-4">Europe</a>
+                </li>
+                <li className="tab">
+                <a href="#picsMexico" className="indigo-text text-darken-4">Mexico</a>
+                </li>
+                <li className="tab">
+                <a href="#picsBahamas" className="indigo-text text-darken-4">Bahamas</a>
+                </li>
+                <li className="tab">
+                <a href="#picsHonduras" className="indigo-text text-darken-4">Honduras</a>
+                </li>
+                <li className="tab">
+                <a href="#picsThailand" className="indigo-text text-darken-4">Thailand</a>
+                </li>
+                <li className="tab">
+                <a href="#picsMalaysia" className="indigo-text text-darken-4">Malaysia</a>
+                </li>
+                <li className="tab">
+                <a href="#picsKorea" className="indigo-text text-darken-4">Korea</a>
+                </li>
+                <li className="tab">
+                <a href="#picsJapan" className="indigo-text text-darken-4">Japan</a>
+                </li>
             </ul>
             </div>
             </div>
@@ -2210,7 +2216,7 @@ class travel extends Component {
                 </div>
             </div>
             </div>
-                </section>
+            </section>
                 
             <section className="container section" id="picsEurope">
             <div className="row">
@@ -2521,6 +2527,373 @@ class travel extends Component {
                 </div>
             </div>
             
+            </section> 
+
+            <section className="container section" id="picsAustralia">
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/113.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/114.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/115.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/116.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/117.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/118.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/119.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/120.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/121.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/122.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/123.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/124.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </section> 
+
+            <section className="container section" id="picsNewZealand">
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/125.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/126.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/127.PNG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/128.PNG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/129.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/130.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/131.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/132.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/133.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/134.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/135.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/136.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/137.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/138.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/139.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/140.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/141.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/142.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/143.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/144.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                
+                </div>
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/145.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/146.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/147.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/148.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/149.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/150.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/151.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/152.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/153.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/154.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/155.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/156.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="row">
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/157.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/158.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/159.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                    <div className="col s12 m6 l3">
+                        <div className="card">
+                        <div className="card-image">
+                            <img src="../travelPics/160.JPG" alt="" className="responsive-img materialboxed"/>
+                        </div>
+                        </div>
+                    </div>
+                </div>
             </section> 
 
             <section className="container section" id="picsMexico">

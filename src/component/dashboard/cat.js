@@ -31,7 +31,7 @@ class cat extends Component {
                         <div className="YXdetail">
                             <p className="YXdetailP">Name: Latiao</p>
                             <p className="YXdetailP">Gender: Male</p>
-                            <p className="YXdetailP">Born: October 12, 2016(age 8 years), Canada</p>
+                            <p className="YXdetailP">Born: October 12, 2016(age 10 years), Canada</p>
                             <p className="YXdetailP">Weight: 5.7kg</p>
                         </div>
                     </div>
@@ -39,7 +39,7 @@ class cat extends Component {
 
                 <h4 className="titleENG center">Some Pictures...</h4>    
 
-              <div className="row">
+                <div className="row">
                     <div className="col s12 m4 l4">
                         <div className="card">
                         <div className="card-image">
@@ -117,7 +117,7 @@ class cat extends Component {
                     </div>
                 </div>
 
-                <div className="row">
+                {/* <div className="row">
                     <div className="col s12 m4 l4">
                         <div className="card">
                         <div className="card-image">
@@ -141,10 +141,9 @@ class cat extends Component {
                         </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
 
-        
-                <div className="row">
+                {/* <div className="row">
                     <div className="col s12 m4 l4">
                         <div className="card">
                         <div className="card-image">
@@ -168,11 +167,9 @@ class cat extends Component {
                         </div>
                         </div>
                     </div>
-                </div>
-
+                </div> */}
         
-        
-                <div className="row">
+                {/* <div className="row">
                     <div className="col s12 m4 l4">
                         <div className="card">
                         <div className="card-image">
@@ -196,11 +193,9 @@ class cat extends Component {
                         </div>
                         </div>
                     </div>
-                </div>
-
+                </div> */}
         
-        
-                <div className="row">
+                {/* <div className="row">
                     <div className="col s12 m4 l4">
                         <div className="card">
                         <div className="card-image">
@@ -224,10 +219,9 @@ class cat extends Component {
                         </div>
                         </div>
                     </div>
-        </div>
+                </div> */}
         
-        
-                        <div className="row">
+                {/* <div className="row">
                     <div className="col s12 m4 l4">
                         <div className="card">
                         <div className="card-image">
@@ -251,9 +245,9 @@ class cat extends Component {
                         </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
         
-                        <div className="row">
+                {/* <div className="row">
                     <div className="col s12 m4 l4">
                         <div className="card">
                         <div className="card-image">
@@ -277,7 +271,7 @@ class cat extends Component {
                         </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
         
        
             </section>

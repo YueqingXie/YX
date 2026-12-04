@@ -848,3 +848,13 @@ textarea.materialize-textarea:focus:not([readonly]){
   border-width: 1px;
   padding-top: 20px;
 }
+
+.travel-tabs {
+    width: 140%;
+    margin-left: -20%;
+}
+
+.music-tabs {
+    width: 120%;
+    margin-left: -10%;
+}
