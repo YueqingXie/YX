@@ -21,7 +21,7 @@ class music extends Component {
             <div className="scrollspy" id="top">
             <div className="row">
                 <div className="col s12 l8 offset-l2">
-                    <ul className="tabs music-tabs">
+                    <ul className="tabs">
                         <li className="tab">
                             <a href="#one-person-ensemble" className="active black-text">
                                 One-Person Ensemble

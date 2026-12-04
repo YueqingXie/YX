@@ -850,11 +850,14 @@ textarea.materialize-textarea:focus:not([readonly]){
 }
 
 .travel-tabs {
-    width: 140%;
-    margin-left: -20%;
-}
-
-.music-tabs {
     width: 120%;
     margin-left: -10%;
+    overflow-x: auto;
+}
+
+@media only screen and (max-width: 992px) {
+    .travel-tabs {
+        width: 100%;
+        margin-left: 0;
+    }
 }
